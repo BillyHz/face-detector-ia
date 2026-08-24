@@ -1,0 +1,7 @@
+# Pinned to versions known to play nicely on Windows + Python 3.10/3.11.
+# Regenerate by running:  pip freeze > requirements.txt
+numpy<2
+tensorflow>=2.15,<3
+opencv-python>=4.8,<5
+deepface>=0.0.79
+pyttsx3>=2.90

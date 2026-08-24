@@ -1,0 +1,51 @@
+# --- Python ------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# --- Environments ------------------------------------------------------
+.venv/
+venv/
+ENV/
+env/
+.env
+.env.*
+
+# --- DeepFace caches (regenerated automatically on first run) --------
+# Each model writes its own pickle, e.g. representations_facenet.pkl.
+db/*.pkl
+
+# --- IDE / editors ---------------------------------------------------
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --- OS noise --------------------------------------------------------
+# macOS
+.DS_Store
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+# Linux
+*~
